@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Timer App</h1>
+      <div class="input-container ">
+        <input type="text" placeholder="Input Time : Minute" id="minuteValue" value="">
+        <button type="submit" onclick="getTimeValue()">Ok</button>
+      </div>
+      <h3><span id="hour">00</span> : <span id="minute">00</span> : <span id="second">00</span></h3>
+      <div class="button-container">
+        <button id="spButton" onclick="startButton()">Start</button>
+        <button id="resetButton" onclick="resetButton()">Reset</button>
+      </div>
+    </div>
+    <script src="./script.js">
+    </script>
+  </body>
+</html>
+
